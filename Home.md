@@ -1,1 +1,32 @@
+# PepperEvolution
+
 Welcome to the PepperEvolution wiki!
+
+An off-board mind for a SoftBank Pepper robot. A small bridge on the robot exposes its hardware as safe, bounded endpoints; a host application listens, sees and decides with Claude, and speaks and moves through Pepper. The goal is **presence**: a robot that is attentive, consistent and responsive enough to feel like someone in the room.
+
+**Current version: 0.3.0** (pre-1.0). See [[Versions]].
+
+## Where things stand
+
+| Milestone | Status |
+|-----------|--------|
+| M0 First live session | ✅ complete (2026-09-22) |
+| M1 Reactive layer | ✅ working on the robot; tuning open |
+| M2 Voice input | ✅ working on the robot; latency and barge-in open |
+| M3 Vision grounding | not started |
+| M4 World model | 🟡 first slice done (people awareness, "Around you" line) |
+| M5 Memory and people | not started |
+| M6 Robustness and operations | not started |
+
+Details: [[Roadmap]] · live tracking: [milestones](https://github.com/mfbergmann/PepperEvolution/milestones) and [issues](https://github.com/mfbergmann/PepperEvolution/issues)
+
+## Pages
+
+- [[Roadmap]]: milestones, goals and what is left
+- [[Architecture]]: the design in brief
+- [[Test sessions]]: what was tested on the robot and what it found
+- [[Versions]]: numbering and history
+
+## In the repository (the source of truth)
+
+- [README](https://github.com/mfbergmann/PepperEvolution#readme) · [Getting started](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/GETTING_STARTED.md) · [Architecture](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/ARCHITECTURE.md) · [Roadmap](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/ROADMAP.md) · [Safety ledger](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/SAFETY.md) · [Bridge API](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/BRIDGE_API.md) · [Handoff notes](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/HANDOFF.md) · [Research notes](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/RESEARCH_2026-09.md) · [Changelog](https://github.com/mfbergmann/PepperEvolution/blob/main/CHANGELOG.md)

@@ -1,0 +1,33 @@
+# Roadmap
+
+Summary of [docs/ROADMAP.md](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/ROADMAP.md), which has the full detail and test results. Open work is tracked as [issues by milestone](https://github.com/mfbergmann/PepperEvolution/milestones).
+
+## M0: First live session ✅
+The bridge runs on Pepper, every endpoint answers, one AI conversation works end to end. Done 2026-09-22, including base moves checked with odometry. Five bugs found only on hardware were fixed (deploy path, emergency-stop rest, looping animations, speech stop, microphone frame size).
+
+## M1: Reactive layer ✅ (tuning open)
+Pepper looks alive while the model thinks, without a model call: "stop" / "be quiet" / "look at me" handled locally, eye colours for listening / thinking / speaking, spoken fillers, head tracking, spoken touch reactions.
+Open: [chest LED and idle gesture, tuning on the robot](https://github.com/mfbergmann/PepperEvolution/milestone/2).
+
+## M2: Voice input ✅ (latency open)
+People talk to Pepper through its own microphone; Pepper does not hear itself. NVIDIA Nemotron streaming recogniser chosen (6 % word errors in a noisy room against 37 % before); Sonnet 5 at medium effort chosen for spoken turns.
+Open: [under 2 s from end of speech, barge-in, fine-tuning on the lab's voices](https://github.com/mfbergmann/PepperEvolution/milestone/3).
+
+## M3: Vision grounding
+Act on what Pepper sees: turn to a point in a photo, check the result of an action with a photo, depth for distances.
+Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/4).
+
+## M4: World model 🟡
+Pepper knows what is around it between turns. Done: debounced people events with distance and gaze, and an "Around you" sentence in the model's context every turn.
+Open: [greet newcomers, Creative AI Hub server, periodic vision pass, detail tool](https://github.com/mfbergmann/PepperEvolution/milestone/5).
+
+## M5: Memory and people
+Remember who Pepper met and what was said, across sessions; recognise returning people.
+Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/6).
+
+## M6: Robustness and operations
+Bridge autostart and watchdog, per-turn latency budget, session recording.
+Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/7).
+
+## 1.0
+Pepper can be left running in the lab as a presence: M4 and M5 done and a week of unattended daily use without a safety incident or restart.
