@@ -15,6 +15,7 @@ Open: [under 2 s from end of speech, barge-in, fine-tuning on the lab's voices](
 
 ## M3: Vision grounding
 Act on what Pepper sees: turn to a point in a photo, check the result of an action with a photo, depth for distances.
+Built 2026-09-29, robot check next session: sharp photos (wait for a still head, retake when blurry).
 Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/4).
 
 ## M4: World model 🟡
@@ -27,6 +28,7 @@ Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/6).
 
 ## M6: Robustness and operations
 Bridge autostart and watchdog, per-turn latency budget, session recording.
+Built 2026-09-29, robot check next session: bridge autostart at boot (NAOqi package, tested on the desktop build).
 Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/7).
 
 ## 1.0
