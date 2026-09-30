@@ -9,3 +9,4 @@ Details and numbers are in [docs/HANDOFF.md](https://github.com/mfbergmann/Peppe
 | 2026-09-22 | Open public room | Base moves with odometry; model comparison (typed and spoken); speech-to-text recordings | M0 complete; Sonnet 5 medium chosen; recogniser the weak link in noise |
 | 2026-09-22 | Offline | Speech-to-text comparison on the recordings | Nemotron streaming chosen (6 % vs 37 % word errors) |
 | 2026-09-23 | Office | Nemotron live; people smoothing and "Around you" line | 5/5 spoken prompts heard exactly; people events stable |
+| 2026-09-29 | Office, then open room | Sonnet 5.5 vs Sonnet 5 (typed and blind spoken); local Qwen3-VL on Alien3; greeting newcomers | Sonnet 5.5 chosen (about equal spoken, faster first words typed); local model 2x faster but describes without looking; greeting passes: picked up at 2.9 m, head turns at once, speech ~2 s later; head reflexes and face tracking only while someone is in view |

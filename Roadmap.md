@@ -19,7 +19,7 @@ Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/4).
 
 ## M4: World model 🟡
 Pepper knows what is around it between turns. Done: debounced people events with distance and gaze, and an "Around you" sentence in the model's context every turn.
-Open: [greet newcomers, Creative AI Hub server, periodic vision pass, detail tool](https://github.com/mfbergmann/PepperEvolution/milestone/5).
+Greeting newcomers done 2026-09-29 (tested on the robot; head turns to newcomers, face tracking while someone is in view). Open: [Creative AI Hub server, periodic vision pass, detail tool](https://github.com/mfbergmann/PepperEvolution/milestone/5).
 
 ## M5: Memory and people
 Remember who Pepper met and what was said, across sessions; recognise returning people.
