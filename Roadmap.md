@@ -15,7 +15,7 @@ Open: [under 2 s from end of speech, barge-in, fine-tuning on the lab's voices](
 
 ## M3: Vision grounding
 Act on what Pepper sees: turn to a point in a photo, check the result of an action with a photo, depth for distances.
-Sharp photos done 2026-10-01 (verified on the robot).
+Sharp photos done 2026-10-01 (verified on the robot). Next: follow me ([#18](https://github.com/mfbergmann/PepperEvolution/issues/18)).
 Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/4).
 
 ## M4: World model 🟡
