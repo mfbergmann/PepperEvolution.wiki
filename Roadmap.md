@@ -29,6 +29,7 @@ Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/6).
 ## M6: Robustness and operations
 Bridge autostart and watchdog, per-turn latency budget, session recording.
 Bridge autostart at boot done 2026-10-01 (verified after a reboot); watchdog still open.
+**Priority:** every robot session is recorded and reviewed; real interactions are the main source of fixes ([#16](https://github.com/mfbergmann/PepperEvolution/issues/16)). Done: full host log (transcripts, what Pepper says, tool results), utterance audio, photo log. Next: one folder per session, a per-turn record with timings, and a review script.
 Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/7).
 
 ## 1.0
