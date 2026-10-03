@@ -11,6 +11,7 @@ Details and numbers are in [docs/HANDOFF.md](https://github.com/mfbergmann/Peppe
 | 2026-09-23 | Office | Nemotron live; people smoothing and "Around you" line | 5/5 spoken prompts heard exactly; people events stable |
 | 2026-09-29 | Office, then open room | Sonnet 5.5 vs Sonnet 5 (typed and blind spoken); local Qwen3-VL on Alien3; greeting newcomers | Sonnet 5.5 chosen (about equal spoken, faster first words typed); local model 2x faster but describes without looking; greeting passes: picked up at 2.9 m, head turns at once, speech ~2 s later; head reflexes and face tracking only while someone is in view |
 | 2026-10-01 | Office | 0.4.0 checklist: autostart, sharp photos, neutral pose, look-back | Autostart verified after a reboot; photos sharp (400-1411 vs 76-200); two bugs fixed on the robot: an old photo described as the current view, and a paused face tracker pulling the head back before the shot (tracking now held off) |
+| 2026-10-06 (planned) | Open room, with people | System one in the loop: command router, addressee gate, camera frame stream, session records | Plan: `docs/HANDOFF.md`; tracking [#22](https://github.com/mfbergmann/PepperEvolution/issues/22) |
 
 ## Session records
 

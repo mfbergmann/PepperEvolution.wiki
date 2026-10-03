@@ -21,6 +21,7 @@ Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/4).
 ## M4: World model 🟡
 Pepper knows what is around it between turns. Done: debounced people events with distance and gaze, and an "Around you" sentence in the model's context every turn.
 Greeting newcomers done 2026-09-29 (tested on the robot; head turns to newcomers, face tracking while someone is in view). Open: [Creative AI Hub server, periodic vision pass, detail tool](https://github.com/mfbergmann/PepperEvolution/milestone/5).
+Tested 2026-10-03: local decision models (Ollama's Nimble and Clef Flash on the Creative AI Hub) judge the situation before Claude is called: addressed to Pepper? 21/22 in under 0.1 s; four questions about a camera frame in 0.15-0.25 s; picking Pepper's first action from a spoken command 26/28 with no false actions ([#20](https://github.com/mfbergmann/PepperEvolution/issues/20), [#21](https://github.com/mfbergmann/PepperEvolution/issues/21)).
 
 ## M5: Memory and people
 Remember who Pepper met and what was said, across sessions; recognise returning people.
