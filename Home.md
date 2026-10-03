@@ -30,3 +30,5 @@ Details: [[Roadmap]] · live tracking: [milestones](https://github.com/mfbergman
 ## In the repository (the source of truth)
 
 - [README](https://github.com/mfbergmann/PepperEvolution#readme) · [Getting started](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/GETTING_STARTED.md) · [Architecture](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/ARCHITECTURE.md) · [Roadmap](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/ROADMAP.md) · [Safety ledger](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/SAFETY.md) · [Bridge API](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/BRIDGE_API.md) · [Handoff notes](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/HANDOFF.md) · [Research notes](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/RESEARCH_2026-09.md) · [Changelog](https://github.com/mfbergmann/PepperEvolution/blob/main/CHANGELOG.md)
+
+Running it yourself: [setup profiles](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/SETUP_PROFILES.md) (cloud models only, or with a local GPU machine for fast judgements).
