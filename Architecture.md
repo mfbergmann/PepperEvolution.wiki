@@ -5,9 +5,9 @@ Full version: [docs/ARCHITECTURE.md](https://github.com/mfbergmann/PepperEvoluti
 - **Pepper** runs a thin bridge (Python 2.7, NAOqi 2.5) that exposes its hardware as bounded endpoints and enforces every safety limit itself: sonar guard, emergency stop, no motion while resting, microphone muted while it speaks.
 - **The host** thinks, in four layers that run at different speeds:
   1. **Reflexes** (milliseconds, no model): "stop", "be quiet", eye-colour state, fillers.
-  2. **Perception** (continuous): speech-to-text (Nemotron), people detection, and later a periodic vision pass on the Creative AI Hub GPUs.
+  2. **Perception** (continuous): speech-to-text (Nemotron), people detection, and fast local judgements on a Creative AI Hub GPU (is this meant for Pepper? which action to start? is someone waving?), all failing open when the GPU is unreachable.
   3. **World model**: our own record of who and what is around, shared by every part.
   4. **Mind**: one conversational model (Claude) that talks and acts. Only the mind speaks.
-- Later: a slow **reflection loop** for initiative, and **memory** across sessions.
+- Next: **memory**, the place where people, places and events are kept (being designed now), then a slow **reflection loop** for initiative.
 
 Rules: safety lives lowest; nothing waits for a model that does not have to; one voice; state lives in our code, not in a model; camera frames stay in memory at runtime.

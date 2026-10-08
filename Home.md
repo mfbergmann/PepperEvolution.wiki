@@ -4,19 +4,19 @@ Welcome to the PepperEvolution wiki!
 
 An off-board mind for a SoftBank Pepper robot. A small bridge on the robot exposes its hardware as safe, bounded endpoints; a host application listens, sees and decides with Claude, and speaks and moves through Pepper. The goal is **presence**: a robot that is attentive, consistent and responsive enough to feel like someone in the room.
 
-**Current version: 0.3.0** (pre-1.0). See [[Versions]].
+**Current version: 0.5.1** (pre-1.0, 2026-10-08). See [[Versions]].
 
 ## Where things stand
 
 | Milestone | Status |
 |-----------|--------|
 | M0 First live session | ✅ complete (2026-09-22) |
-| M1 Reactive layer | ✅ working on the robot; tuning open |
-| M2 Voice input | ✅ working on the robot; latency and barge-in open |
-| M3 Vision grounding | not started |
-| M4 World model | 🟡 first slice done (people awareness, "Around you" line) |
-| M5 Memory and people | not started |
-| M6 Robustness and operations | not started |
+| M1 Reactive layer | ✅ working on the robot, including the command router (actions about 0.25 s after the transcript); tuning open |
+| M2 Voice input | ✅ working on the robot (first word about 2 s after the transcript); side talk with two people, cut-off sentences, shorter replies and barge-in open |
+| M3 Vision grounding | 🟡 sharp photos and the handshake done; come to me, pointing, look at a point, follow me open |
+| M4 World model | 🟡 who is in view, greetings and camera judgements done; memory of what is out of view, scene descriptions and the detail tool open. **Memory architecture being designed now** |
+| M5 Memory and people | not started (after the memory architecture) |
+| M6 Robustness and operations | 🟡 bridge autostart and session records done; watchdog open |
 
 Details: [[Roadmap]] · live tracking: [milestones](https://github.com/mfbergmann/PepperEvolution/milestones) and [issues](https://github.com/mfbergmann/PepperEvolution/issues)
 
