@@ -1,9 +1,10 @@
 # Versions
 
-Pre-1.0 numbering: `0.MINOR.PATCH`, one minor version per milestone-sized step. Full notes: [CHANGELOG.md](https://github.com/mfbergmann/PepperEvolution/blob/main/CHANGELOG.md). Tags: [v0.1.0, v0.2.0, v0.3.0, v0.4.0, v0.5.0, v0.5.1](https://github.com/mfbergmann/PepperEvolution/tags).
+Pre-1.0 numbering: `0.MINOR.PATCH`, one minor version per milestone-sized step. Full notes: [CHANGELOG.md](https://github.com/mfbergmann/PepperEvolution/blob/main/CHANGELOG.md). Tags: [v0.1.0, v0.2.0, v0.3.0, v0.4.0, v0.5.0, v0.5.1, v0.6.0](https://github.com/mfbergmann/PepperEvolution/tags).
 
 | Version | Date | Summary |
 |---------|------|---------|
+| 0.6.0 | 2026-10-08 | Memory, built offline (robot test next): one structure for working memory (Pepper's pose, people remembered out of view, voice direction, scene notes, a timeline and the recall tool) and long-term memory (people who agreed, facts, session episodes; consent checked in code, "forget me"). Bridge: odometry pose, sound localisation |
 | 0.5.1 | 2026-10-08 | Fixes from the first robot session with system one: a handshake that holds and notices being taken, routed "look at me", the addressee gate in conversation and when alone, turning to face people, people reports that follow moves, camera thresholds, quiet model outages |
 | 0.5.0 | 2026-10-03 | System one in the loop (built offline; robot test 2026-10-08): addressee gate, command router, camera judgements on a local GPU machine, session records and review script, setup guide for cloud-only and lab setups |
 | 0.4.0 | 2026-09-29 | Greeting newcomers and head reflexes (tested on the robot); Sonnet 5.5; local models through Ollama; sharp photos, neutral pose after gestures and bridge autostart (built offline, robot check next session) |

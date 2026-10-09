@@ -23,10 +23,15 @@ Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/4).
 Pepper knows what is around it between turns. Done: debounced people events with distance and gaze, and an "Around you" sentence in the model's context every turn.
 Greeting newcomers done 2026-09-29 (tested on the robot; head turns to newcomers, face tracking while someone is in view). Open: [Creative AI Hub server, periodic vision pass, detail tool](https://github.com/mfbergmann/PepperEvolution/milestone/5).
 Local decision models (Ollama's Nimble and Clef Flash on the Creative AI Hub) judge the situation before Claude is called ([#20](https://github.com/mfbergmann/PepperEvolution/issues/20)): built in 0.5 and verified on the robot 2026-10-08 (addressee gate, command router, camera judgements about once a second; a wave gets a reply about 3.6 s later).
-Missing: memory. A person is forgotten once they leave the camera's view ([#27](https://github.com/mfbergmann/PepperEvolution/issues/27)); no scene description ([#11](https://github.com/mfbergmann/PepperEvolution/issues/11)) or detail tool ([#12](https://github.com/mfbergmann/PepperEvolution/issues/12)). **Next: the memory architecture**, one structure for people, places and events that these and Milestone 5 build on.
+**Memory, built in 0.6.0** ([design](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/MEMORY.md), [#29](https://github.com/mfbergmann/PepperEvolution/issues/29)), not yet on the robot:
+- Pepper's pose and people remembered out of view ([#27](https://github.com/mfbergmann/PepperEvolution/issues/27)); replayed on the 2026-10-08 sessions, the direction was predicted within a median of 7°.
+- Where a voice came from ([#12](https://github.com/mfbergmann/PepperEvolution/issues/12), [#24](https://github.com/mfbergmann/PepperEvolution/issues/24)).
+- Scene notes ([#11](https://github.com/mfbergmann/PepperEvolution/issues/11)).
+- A recall tool over a timeline of what just happened.
 
-## M5: Memory and people
+## M5: Memory and people 🟡
 Remember who Pepper met and what was said, across sessions; recognise returning people.
+Long-term store built in 0.6.0 ([#13](https://github.com/mfbergmann/PepperEvolution/issues/13)): people who agreed to be remembered (consent checked against what Pepper heard), facts, session episodes, 90-day expiry, "forget me". Identity, opt-in, comes next ([#14](https://github.com/mfbergmann/PepperEvolution/issues/14)).
 Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/6).
 
 ## M6: Robustness and operations

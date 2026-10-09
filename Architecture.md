@@ -8,6 +8,10 @@ Full version: [docs/ARCHITECTURE.md](https://github.com/mfbergmann/PepperEvoluti
   2. **Perception** (continuous): speech-to-text (Nemotron), people detection, and fast local judgements on a Creative AI Hub GPU (is this meant for Pepper? which action to start? is someone waving?), all failing open when the GPU is unreachable.
   3. **World model**: our own record of who and what is around, shared by every part.
   4. **Mind**: one conversational model (Claude) that talks and acts. Only the mind speaks.
-- Next: **memory**, the place where people, places and events are kept (being designed now), then a slow **reflection loop** for initiative.
+- **Memory** (0.6.0, [docs/MEMORY.md](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/MEMORY.md)) has two tiers that share one vocabulary:
+  - working memory: the world model, with Pepper's pose, people including those out of view, voice direction, scene notes and a timeline;
+  - long-term memory: people who agreed to be remembered, facts and session episodes, with "forget me".
+  Everything enters through one function, readers are pure views, and no model is called when memory is read.
+- Next: a slow **reflection loop** for initiative.
 
 Rules: safety lives lowest; nothing waits for a model that does not have to; one voice; state lives in our code, not in a model; camera frames stay in memory at runtime.
