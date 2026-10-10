@@ -12,6 +12,6 @@ Full version: [docs/ARCHITECTURE.md](https://github.com/mfbergmann/PepperEvoluti
   - working memory: the world model, with Pepper's pose, people including those out of view, voice direction, scene notes and a timeline;
   - long-term memory: people who agreed to be remembered, facts and session episodes, with "forget me".
   Everything enters through one function, readers are pure views, and no model is called when memory is read.
-- Next: a slow **reflection loop** for initiative.
+- A slow **reflection loop** for initiative: a first slice in 0.7.0, off by default. It reads working memory and hands a short "[Initiative]" turn to the mind, which may say one thing or nothing; there is still one voice.
 
 Rules: safety lives lowest; nothing waits for a model that does not have to; one voice; state lives in our code, not in a model; camera frames stay in memory at runtime.
