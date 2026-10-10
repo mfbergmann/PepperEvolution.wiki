@@ -12,11 +12,12 @@ Open: [chest LED and idle gesture, tuning on the robot](https://github.com/mfber
 
 ## M2: Voice input ✅ (latency open)
 People talk to Pepper through its own microphone; Pepper does not hear itself. NVIDIA Nemotron streaming recogniser chosen (6 % word errors in a noisy room against 37 % before); Sonnet 5.5 at medium effort chosen for spoken turns (2026-09-29). Addressee gate (0.5): side talk gets no reply; alone with Pepper, everything in a conversation is answered.
-Open: [side talk with two people and what Pepper said (#25), cut-off sentences (#26), shorter replies, under 2 s from end of speech, barge-in, fine-tuning on the lab's voices](https://github.com/mfbergmann/PepperEvolution/milestone/3).
+Built in 0.7.0, robot test next: waiting up to 2.5 s for the rest of a clearly unfinished sentence ([#26](https://github.com/mfbergmann/PepperEvolution/issues/26); 10 of 11 recorded cut-offs caught, no complete utterance held) and shorter replies ([#19](https://github.com/mfbergmann/PepperEvolution/issues/19); replies of four sentences or more from about 42 % to about 20 % in a replay).
+Open: [side talk with two people and what Pepper said (#25), under 2 s from end of speech, barge-in, fine-tuning on the lab's voices](https://github.com/mfbergmann/PepperEvolution/milestone/3).
 
 ## M3: Vision grounding
 Act on what Pepper sees: turn to a point in a photo, check the result of an action with a photo, depth for distances.
-Sharp photos done 2026-10-01 (verified on the robot); handshake that holds and notices being taken (2026-10-08). Open: come to me ([#24](https://github.com/mfbergmann/PepperEvolution/issues/24)), pointing ([#28](https://github.com/mfbergmann/PepperEvolution/issues/28)), follow me ([#18](https://github.com/mfbergmann/PepperEvolution/issues/18)).
+Sharp photos done 2026-10-01 (verified on the robot); handshake that holds and notices being taken (2026-10-08). Built in 0.7.0, robot test next: pointing at a spot in a photo, the person or a direction ([#28](https://github.com/mfbergmann/PepperEvolution/issues/28)), looking at a spot in a photo ([#6](https://github.com/mfbergmann/PepperEvolution/issues/6)), and a camera fallback for come to me ([#24](https://github.com/mfbergmann/PepperEvolution/issues/24)). Open: follow me ([#18](https://github.com/mfbergmann/PepperEvolution/issues/18)).
 Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/4).
 
 ## M4: World model 🟡
@@ -29,6 +30,8 @@ Local decision models (Ollama's Nimble and Clef Flash on the Creative AI Hub) ju
 - Scene notes ([#11](https://github.com/mfbergmann/PepperEvolution/issues/11)).
 - A recall tool over a timeline of what just happened.
 
+**Initiative, a first slice in 0.7.0** (off by default): Pepper may say one short thing unprompted when someone lingers quietly or a question goes unanswered, at most every 3 minutes. Replayed on the 58 minutes recorded on 2026-10-08, it fired three times, none during real conversations.
+
 ## M5: Memory and people 🟡
 Remember who Pepper met and what was said, across sessions; recognise returning people.
 Long-term store built in 0.6.0 ([#13](https://github.com/mfbergmann/PepperEvolution/issues/13)): people who agreed to be remembered (consent checked against what Pepper heard), facts, session episodes, 90-day expiry, "forget me". Identity, opt-in, comes next ([#14](https://github.com/mfbergmann/PepperEvolution/issues/14)).
@@ -36,7 +39,7 @@ Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/6).
 
 ## M6: Robustness and operations
 Bridge autostart and watchdog, per-turn latency budget, session recording.
-Bridge autostart at boot done 2026-10-01 (verified after a reboot); watchdog still open.
+Bridge autostart at boot done 2026-10-01 (verified after a reboot). Watchdog built in 0.7.0 ([#15](https://github.com/mfbergmann/PepperEvolution/issues/15)): restarts a bridge that exits or stops answering; tested on NAOqi's desktop build, robot test next.
 Every robot session is recorded and reviewed; real interactions are the main source of fixes. Done in 0.5 ([#16](https://github.com/mfbergmann/PepperEvolution/issues/16)): one folder per session with logs, audio, photos and a per-turn record with timings and decisions, and a review script.
 Open: [all](https://github.com/mfbergmann/PepperEvolution/milestone/7).
 

@@ -4,7 +4,7 @@ Welcome to the PepperEvolution wiki!
 
 An off-board mind for a SoftBank Pepper robot. A small bridge on the robot exposes its hardware as safe, bounded endpoints; a host application listens, sees and decides with Claude, and speaks and moves through Pepper. The goal is **presence**: a robot that is attentive, consistent and responsive enough to feel like someone in the room.
 
-**Current version: 0.6.0** (pre-1.0, 2026-10-08: memory). See [[Versions]].
+**Current version: 0.7.0** (pre-1.0, 2026-10-09: conversation fixes, pointing, the camera fallback, a watchdog, initiative). See [[Versions]].
 
 ## Where things stand
 
@@ -12,11 +12,11 @@ An off-board mind for a SoftBank Pepper robot. A small bridge on the robot expos
 |-----------|--------|
 | M0 First live session | ✅ complete (2026-09-22) |
 | M1 Reactive layer | ✅ working on the robot, including the command router (actions about 0.25 s after the transcript); tuning open |
-| M2 Voice input | ✅ working on the robot (first word about 2 s after the transcript); side talk with two people, cut-off sentences, shorter replies and barge-in open |
-| M3 Vision grounding | 🟡 sharp photos and the handshake done; come to me, pointing, look at a point, follow me open |
-| M4 World model | 🟡 who is in view, greetings and camera judgements verified on the robot; **memory built in 0.6.0** (pose, people out of view, voice direction, scene notes, recall), robot test next |
+| M2 Voice input | ✅ working on the robot (first word about 2 s after the transcript); waiting for cut-off sentences and shorter replies built in 0.7.0, robot test next; side talk with two people and barge-in open |
+| M3 Vision grounding | 🟡 sharp photos and the handshake done; come to me (camera fallback), pointing and look at a point built in 0.7.0, robot test next; follow me open |
+| M4 World model | 🟡 who is in view, greetings and camera judgements verified on the robot; **memory built in 0.6.0** (pose, people out of view, voice direction, scene notes, recall), a first slice of initiative in 0.7.0 (opt-in); robot test next |
 | M5 Memory and people | 🟡 long-term store with consent and "forget me" built in 0.6.0; identity (opt-in) open |
-| M6 Robustness and operations | 🟡 bridge autostart and session records done; watchdog open |
+| M6 Robustness and operations | 🟡 bridge autostart and session records done; watchdog built in 0.7.0, robot test next |
 
 Details: [[Roadmap]] · live tracking: [milestones](https://github.com/mfbergmann/PepperEvolution/milestones) and [issues](https://github.com/mfbergmann/PepperEvolution/issues)
 
