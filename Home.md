@@ -4,7 +4,7 @@ Welcome to the PepperEvolution wiki!
 
 An off-board mind for a SoftBank Pepper robot. A small bridge on the robot exposes its hardware as safe, bounded endpoints; a host application listens, sees and decides with Claude, and speaks and moves through Pepper. The goal is **presence**: a robot that is attentive, consistent and responsive enough to feel like someone in the room.
 
-**Current version: 0.7.0** (pre-1.0, 2026-10-09: conversation fixes, pointing, the camera fallback, a watchdog, initiative). See [[Versions]].
+**Current version: 0.7.0** (pre-1.0, 2026-10-09: conversation fixes, pointing, the camera fallback, a watchdog, initiative), plus fixes from the 2026-10-20 robot session. See [[Versions]].
 
 ## Where things stand
 
@@ -12,11 +12,11 @@ An off-board mind for a SoftBank Pepper robot. A small bridge on the robot expos
 |-----------|--------|
 | M0 First live session | ✅ complete (2026-09-22) |
 | M1 Reactive layer | ✅ working on the robot, including the command router (actions about 0.25 s after the transcript); tuning open |
-| M2 Voice input | ✅ working on the robot (first word about 2 s after the transcript); waiting for cut-off sentences and shorter replies built in 0.7.0, robot test next; side talk with two people and barge-in open |
-| M3 Vision grounding | 🟡 sharp photos and the handshake done; come to me (camera fallback), pointing and look at a point built in 0.7.0, robot test next; follow me open |
-| M4 World model | 🟡 who is in view, greetings and camera judgements verified on the robot; **memory built in 0.6.0** (pose, people out of view, voice direction, scene notes, recall), a first slice of initiative in 0.7.0 (opt-in); robot test next |
-| M5 Memory and people | 🟡 long-term store with consent and "forget me" built in 0.6.0; identity (opt-in) open |
-| M6 Robustness and operations | 🟡 bridge autostart and session records done; watchdog built in 0.7.0, robot test next |
+| M2 Voice input | ✅ working on the robot (first word about 2 s after the transcript); shorter replies confirmed on the robot (2026-10-20); waiting for cut-off sentences works, with a longer end-of-turn pause on trial; side talk with two people and barge-in open |
+| M3 Vision grounding | 🟡 sharp photos and the handshake done; pointing and look at a point work on the robot (2026-10-20); come to me's camera fallback still to test in the open space; follow me open |
+| M4 World model | 🟡 who is in view, greetings and camera judgements verified on the robot; **memory built in 0.6.0** (pose, people out of view, voice direction, scene notes, recall), a first slice of initiative in 0.7.0 (opt-in); all on the robot since 2026-10-20. Open: voice direction behind Pepper ([#31](https://github.com/mfbergmann/PepperEvolution/issues/31)), a monitor seen as a person ([#32](https://github.com/mfbergmann/PepperEvolution/issues/32)) |
+| M5 Memory and people | 🟡 long-term store with consent and "forget me" built in 0.6.0 and working on the robot (2026-10-20); face identity across encounters (opt-in) wanted next |
+| M6 Robustness and operations | 🟡 bridge autostart and session records done; watchdog on the robot since 2026-10-20 (a killed bridge back in 11 s) |
 
 Details: [[Roadmap]] · live tracking: [milestones](https://github.com/mfbergmann/PepperEvolution/milestones) and [issues](https://github.com/mfbergmann/PepperEvolution/issues)
 

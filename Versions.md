@@ -4,6 +4,7 @@ Pre-1.0 numbering: `0.MINOR.PATCH`, one minor version per milestone-sized step. 
 
 | Version | Date | Summary |
 |---------|------|---------|
+| Unreleased | 2026-10-20 | Fixes from the first robot session with 0.6.0 and 0.7.0: tablet subtitles, sound direction after a bridge restart, the addressee gate's crowd rule, no action from a held fragment, a longer end-of-turn pause, initiative follow-ups after 90 s, an open hand when pointing |
 | 0.7.0 | 2026-10-09 | Built offline (robot test next): waiting for the rest of a sentence cut at a pause, shorter replies, pointing and looking at a spot in a photo, a camera fallback for "come to me", a bridge watchdog, and a first opt-in initiative loop (Pepper may speak unprompted) |
 | 0.6.0 | 2026-10-08 | Memory, built offline (robot test next): one structure for working memory (Pepper's pose, people remembered out of view, voice direction, scene notes, a timeline and the recall tool) and long-term memory (people who agreed, facts, session episodes; consent checked in code, "forget me"). Bridge: odometry pose, sound localisation |
 | 0.5.1 | 2026-10-08 | Fixes from the first robot session with system one: a handshake that holds and notices being taken, routed "look at me", the addressee gate in conversation and when alone, turning to face people, people reports that follow moves, camera thresholds, quiet model outages |
