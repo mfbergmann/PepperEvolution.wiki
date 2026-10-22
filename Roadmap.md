@@ -34,6 +34,8 @@ Local decision models (Ollama's Nimble and Clef Flash on the Creative AI Hub) ju
 
 Next idea: **expect, then check** ([#30](https://github.com/mfbergmann/PepperEvolution/issues/30)). Each action notes what it should change (after turning to face someone, they should be ahead), and plain code compares that with what Pepper perceives next; a mismatch becomes something the mind can act on. It borrows the idea behind world action models without the models, which do not fit Pepper.
 
+**Built in 0.8.0, robot test next ([#33](https://github.com/mfbergmann/PepperEvolution/issues/33)):** a steady camera stream that keeps looking while nobody is in view and looks closer when the view changes, and glances towards voices from where nobody is seen.
+
 ## M5: Memory and people 🟡
 Remember who Pepper met and what was said, across sessions; recognise returning people.
 Long-term store built in 0.6.0 ([#13](https://github.com/mfbergmann/PepperEvolution/issues/13)): people who agreed to be remembered (consent checked against what Pepper heard), facts, session episodes, 90-day expiry, "forget me". Identity, opt-in, comes next ([#14](https://github.com/mfbergmann/PepperEvolution/issues/14)).
