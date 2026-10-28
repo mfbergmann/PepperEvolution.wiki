@@ -34,7 +34,7 @@ Local decision models (Ollama's Nimble and Clef Flash on the Creative AI Hub) ju
 
 Next idea: **expect, then check** ([#30](https://github.com/mfbergmann/PepperEvolution/issues/30)). Each action notes what it should change (after turning to face someone, they should be ahead), and plain code compares that with what Pepper perceives next; a mismatch becomes something the mind can act on. It borrows the idea behind world action models without the models, which do not fit Pepper.
 
-**Built in 0.8.0, robot test next ([#33](https://github.com/mfbergmann/PepperEvolution/issues/33)):** a steady camera stream that keeps looking while nobody is in view and looks closer when the view changes, and glances towards voices from where nobody is seen.
+**Built in 0.8.0, robot test next ([#33](https://github.com/mfbergmann/PepperEvolution/issues/33)):** a steady camera stream that keeps looking while nobody is in view and looks closer when the view changes, and glances towards voices from where nobody is seen. Every frame can be kept for review (`RECORD_CAMERA`): the camera records the whole session.
 
 **Built in 0.8.0, robot test next ([#36](https://github.com/mfbergmann/PepperEvolution/issues/36)):** a map of the office and the open space made with NAOqi's own exploration (started by an operator, never by Pepper itself), named places on it kept across restarts, "where you are" on every turn, and driving to a named place.
 
