@@ -49,5 +49,10 @@ Bridge autostart at boot done 2026-10-01 (verified after a reboot). Watchdog bui
 Every robot session is recorded and reviewed; real interactions are the main source of fixes. Done in 0.5 ([#16](https://github.com/mfbergmann/PepperEvolution/issues/16)): one folder per session with logs, audio, photos and a per-turn record with timings and decisions, and a review script.
 Open: [a cold boot with the watchdog](https://github.com/mfbergmann/PepperEvolution/milestone/7).
 
+## Orchestrator and a local mind 🟡 ([#37](https://github.com/mfbergmann/PepperEvolution/issues/37), started 2026-11-10)
+Route each turn to the right engine on the record, learn routing from outcomes and the tester's marks, then train a local mind toward running everything on one lab machine. Design: [docs/ORCHESTRATOR.md](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/ORCHESTRATOR.md).
+Built 2026-11-10: the ledger (each turn's route, engine, context, cost and outcomes), a default-deny registry of where data may go ([docs/DATA_FLOWS.md](https://github.com/mfbergmann/PepperEvolution/blob/main/docs/DATA_FLOWS.md)), session presence, and the routing as pure functions (recomputed on all recorded sessions with no change). Next: check it on the robot, then an evaluation set and a promotion bar before any learned route; a local mind on Alliance GPUs after Anthropic's terms and consent wording are settled.
+Tested 2026-11-10: DeepSeek-V4-Flash on SHARCNET Brine was 4× faster to the first word but claimed actions it did not make and lost the blind marks 7 to 12 (6 equal); Sonnet stays the mind.
+
 ## 1.0
 Pepper can be left running in the lab as a presence: M4 and M5 done and a week of unattended daily use without a safety incident or restart.
