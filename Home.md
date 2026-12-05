@@ -4,7 +4,7 @@ Welcome to the PepperEvolution wiki!
 
 An off-board mind for a SoftBank Pepper robot. A small bridge on the robot exposes its hardware as safe, bounded endpoints; a host application listens, sees and decides with Claude, and speaks and moves through Pepper. The goal is **presence**: a robot that is attentive, consistent and responsive enough to feel like someone in the room.
 
-**Current version: 0.7.0** (pre-1.0, 2026-10-09: conversation fixes, pointing, the camera fallback, a watchdog, initiative), plus fixes from the 2026-10-20 robot session. See [[Versions]].
+**Current version: 0.8.0, unreleased** (pre-1.0; on the robot since 2026-11-05: beamforming, voice and face identity, side talk, a map, the orchestrator's ledger), plus the work after the 2026-12-04 classroom session, off by default until tested on the robot. See [[Versions]].
 
 ## Where things stand
 
@@ -17,7 +17,7 @@ An off-board mind for a SoftBank Pepper robot. A small bridge on the robot expos
 | M4 World model | 🟡 who is in view, greetings and camera judgements verified on the robot; **memory built in 0.6.0** (pose, people out of view, voice direction, scene notes, recall), a first slice of initiative in 0.7.0 (opt-in); all on the robot since 2026-10-20. Open: voice direction behind Pepper ([#31](https://github.com/tripl-lab/PepperEvolution/issues/31)), a monitor seen as a person ([#32](https://github.com/tripl-lab/PepperEvolution/issues/32): needs labelled frames first). Built 2026-12-05 after the classroom session (robot test next): voice trust tiers, a search routine, one room model, head pitch for seated rooms, a sync chirp ([#39](https://github.com/tripl-lab/PepperEvolution/issues/39)), and the animation library ([#40](https://github.com/tripl-lab/PepperEvolution/issues/40)). Built in 0.8.0 (robot test next): a map with named places and driving between them ([#36](https://github.com/tripl-lab/PepperEvolution/issues/36)) |
 | M5 Memory and people | 🟡 long-term store with consent and "forget me" built in 0.6.0 and working on the robot (2026-10-20); face identity across encounters (opt-in) wanted next |
 | M6 Robustness and operations | 🟡 bridge autostart and session records done; watchdog on the robot since 2026-10-20 (a killed bridge back in 11 s); a likely cause of the 2026-10-27 cold-boot failure (a stale PID file) fixed 2026-12-05 ([#35](https://github.com/tripl-lab/PepperEvolution/issues/35), cold boot to confirm) |
-| Orchestrator and a local mind ([#37](https://github.com/tripl-lab/PepperEvolution/issues/37)) | 🟡 ledger, data registry and routing as pure functions built 2026-11-10 (routing recomputed on all recorded sessions: no change); robot check next, then evaluation and learned routing; a local mind trained on Alliance GPUs later. Sonnet stays the mind (DeepSeek on Brine lost the blind marks 7 to 12) |
+| M7 Orchestrator and a local mind ([#37](https://github.com/tripl-lab/PepperEvolution/issues/37)) | 🟡 ledger, data registry and routing as pure functions built 2026-11-10 (routing recomputed on all recorded sessions: no change); robot check next, then evaluation and learned routing; a local mind trained on Alliance GPUs later. Sonnet stays the mind (DeepSeek on Brine lost the blind marks 7 to 12) |
 
 Details: [[Roadmap]] · live tracking: [milestones](https://github.com/tripl-lab/PepperEvolution/milestones) and [issues](https://github.com/tripl-lab/PepperEvolution/issues)
 
