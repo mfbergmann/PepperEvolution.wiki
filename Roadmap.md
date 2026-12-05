@@ -21,6 +21,7 @@ Still listed: [side talk with two people (#25; the signal can stay armed too lon
 Act on what Pepper sees: turn to a point in a photo, check the result of an action with a photo, depth for distances.
 Sharp photos done 2026-10-01 (verified on the robot); handshake that holds and notices being taken (2026-10-08). Built in 0.7.0 and working on the robot (2026-10-20): pointing at a spot in a photo, the person or a direction ([#28](https://github.com/tripl-lab/PepperEvolution/issues/28)), looking at a spot in a photo ([#6](https://github.com/tripl-lab/PepperEvolution/issues/6)), and a camera fallback for come to me ([#24](https://github.com/tripl-lab/PepperEvolution/issues/24)), still to test in the open space. Open: follow me ([#18](https://github.com/tripl-lab/PepperEvolution/issues/18)).
 Built 2026-12-05, robot test next: finding someone as one routine ([#39](https://github.com/tripl-lab/PepperEvolution/issues/39), `PERSON_SEARCH`): turn the body towards a trusted voice or a given clock position, look, then sweep on; never drives.
+Built 2026-12-05, robot test next: follow me ([#18](https://github.com/tripl-lab/PepperEvolution/issues/18), `FOLLOW_ME`): short guarded steps at most 0.3 m/s, at least 0.8 m away, only when asked, ending at once on stop, a head touch or a lost person.
 Open: [come to me in the open space, the open hand when pointing, follow me, verify-after-act, depth](https://github.com/tripl-lab/PepperEvolution/milestone/4).
 
 ## M4: World model 🟡
